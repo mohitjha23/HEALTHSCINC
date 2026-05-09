@@ -5,7 +5,7 @@ import { toast } from "react-toastify";
 export const DoctorContext = createContext();
 
 const DoctorContextProvider = (props) => {
-  const backendUrl = import.meta.env.VITE_BACKEND_URL;
+  const backendUrl = "https://healthscinc-backend.onrender.com";
 
   const [dtoken, setDtoken] = useState(localStorage.getItem("dtoken") || "");
 
